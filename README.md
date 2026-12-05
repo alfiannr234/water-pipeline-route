@@ -26,7 +26,7 @@ Repository ini berisi implementasi *source code* Final Project mata kuliah **Des
 
 **Link Video:** https://drive.google.com/file/d/1pFo_1R_xil0CMI35vWKzLC8ebeCAOR57/view?usp=drive_link
 
-**Dokumen:** [Artikel / Paper (PDF)](Artikel_Optimasi_Rute_Pipa_Air_Prim_Kruskal.pdf) · [Naskah Artikel (DOCX)](paper/Artikel_Optimasi_Rute_Pipa_Air_Prim_Kruskal.docx) · [Slide Presentasi (PDF)](PPT%20-%20Tata%20Letak%20Pipa%20Air%20Bersih_%20Prim%20_%20Kruskal.pdf) · [Jurnal Bengawan Solo (Sinta 4)](https://jurnal.surakarta.go.id/index.php/jbs)
+**Dokumen:** [Artikel / Paper (PDF)](Artikel_Optimasi_Rute_Pipa_Air_Prim_Kruskal.pdf) · [Naskah Artikel (DOCX)](paper/Artikel_Optimasi_Rute_Pipa_Air_Prim_Kruskal.docx) · [Slide Presentasi (PDF)](PPT%20-%20Tata%20Letak%20Pipa%20Air%20Bersih_%20Prim%20_%20Kruskal.pdf) · [Daftar Pustaka Terverifikasi](LITERATURE.md) · [Jurnal Bengawan Solo (Sinta 4)](https://jurnal.surakarta.go.id/index.php/jbs)
 
 ---
 
@@ -139,6 +139,7 @@ flowchart LR
 ```text
 water-pipeline-route/
 ├── README.md                                              # dokumentasi proyek ini
+├── LITERATURE.md                                          # 21 referensi terverifikasi beserta DOI/URL dan ringkasan
 ├── main.py                                                # skrip utama CLI (studi kasus OSM + benchmark)
 ├── requirements.txt                                       # pustaka Python (osmnx, networkx, matplotlib)
 ├── .gitignore                                             # pengecualian cache OSMnx, __pycache__, venv
@@ -486,6 +487,8 @@ Pada Prim *heap* versi *lazy*, setiap sisi masuk ke *heap* paling banyak satu ka
 
 ## Daftar Pustaka
 
+Ringkasan isi dan status verifikasi DOI/tautan untuk seluruh 21 referensi tersedia pada [LITERATURE.md](LITERATURE.md).
+
 [1] G. Boeing, "OSMnx: New methods for acquiring, constructing, analyzing, and visualizing complex street networks," *Computers, Environment and Urban Systems*, vol. 65, pp. 126-139, Sep. 2017. doi: [10.1016/j.compenvurbsys.2017.05.004](https://doi.org/10.1016/j.compenvurbsys.2017.05.004).
 
 [2] T. H. Cormen, C. E. Leiserson, R. L. Rivest, and C. Stein, *Introduction to Algorithms*, 4th ed. Cambridge, MA, USA: MIT Press, 2022.
@@ -496,7 +499,7 @@ Pada Prim *heap* versi *lazy*, setiap sisi masuk ke *heap* paling banyak satu ka
 
 [5] R. L. Graham and P. Hell, "On the history of the minimum spanning tree problem," *Annals of the History of Computing*, vol. 7, no. 1, pp. 43-57, Jan. 1985. doi: [10.1109/MAHC.1985.10011](https://doi.org/10.1109/MAHC.1985.10011).
 
-[6] A. A. Hagberg, D. A. Schult, and P. J. Swart, "Exploring network structure, dynamics, and function using NetworkX," in *Proc. 7th Python in Science Conf. (SciPy 2008)*, Pasadena, CA, USA, 2008, pp. 11-15.
+[6] A. A. Hagberg, D. A. Schult, and P. J. Swart, "Exploring network structure, dynamics, and function using NetworkX," in *Proc. 7th Python in Science Conf. (SciPy 2008)*, Pasadena, CA, USA, 2008, pp. 11-15. doi: [10.25080/TCWV9851](https://doi.org/10.25080/TCWV9851).
 
 [7] M. Haklay, "How good is volunteered geographical information? A comparative study of OpenStreetMap and Ordnance Survey datasets," *Environment and Planning B: Planning and Design*, vol. 37, no. 4, pp. 682-703, 2010. doi: [10.1068/b35097](https://doi.org/10.1068/b35097).
 
@@ -508,11 +511,11 @@ Pada Prim *heap* versi *lazy*, setiap sisi masuk ke *heap* paling banyak satu ka
 
 [11] J. B. Kruskal, "On the shortest spanning subtree of a graph and the traveling salesman problem," *Proceedings of the American Mathematical Society*, vol. 7, no. 1, pp. 48-50, Feb. 1956. doi: [10.1090/S0002-9939-1956-0078686-7](https://doi.org/10.1090/S0002-9939-1956-0078686-7).
 
-[12] U. Latifah and E. Sugiharti, "Penerapan algoritma Prim dan Kruskal pada jaringan distribusi air PDAM Tirta Moedal Cabang Semarang Utara," *UNNES Journal of Mathematics*, vol. 4, no. 1, 2015. doi: [10.15294/ujm.v4i1.7418](https://doi.org/10.15294/ujm.v4i1.7418).
+[12] U. Latifah and E. Sugiharti, "Penerapan algoritma Prim dan Kruskal pada jaringan distribusi air PDAM Tirta Moedal Cabang Semarang Utara," *UNNES Journal of Mathematics*, vol. 4, no. 1, pp. 47-57, 2015.
 
-[13] M. M. Manik and C. Sormin, "Optimasi jaringan pipa PDAM Tirta Sanjung Buana di Perumahan Salasah Indah menggunakan algoritma Kruskal," *JISTech (Journal of Islamic Science and Technology)*, vol. 9, no. 2, pp. 249-257, 2024.
+[13] M. M. Manik and C. Sormin, "Optimasi jaringan pipa PDAM Tirta Sanjung Buana di Perumahan Salasah Indah menggunakan algoritma Kruskal," *JISTech (Journal of Islamic Science and Technology)*, vol. 9, no. 2, pp. 249-257, Des. 2024. doi: [10.30829/jistech.v9i2.22728](https://doi.org/10.30829/jistech.v9i2.22728).
 
-[14] W. I. D. Oktavia and T. Djumiarti, "Analisis kualitas pelayanan pada Perusahaan Umum Daerah (Perumda) Air Minum Toya Wening Kota Surakarta (Studi pengelolaan sumber air baku Sungai Bengawan Solo)," *Journal of Public Policy and Management Review*, vol. 14, no. 2, pp. 1423-1441, 2025. doi: [10.14710/jppmr.v14i2.50899](https://doi.org/10.14710/jppmr.v14i2.50899).
+[14] W. I. D. Oktavia and T. Djumiarti, "Analisis kualitas pelayanan pada Perusahaan Umum Daerah (Perumda) Air Minum Toya Wening Kota Surakarta (Studi pengelolaan sumber air baku Sungai Bengawan Solo)," *Journal of Public Policy and Management Review*, vol. 14, no. 2, pp. 1423-1441, Apr. 2025. [OJS UNDIP](https://ejournal3.undip.ac.id/index.php/jppmr/article/view/50899).
 
 [15] Pemerintah Kota Surakarta, *Peraturan Daerah Kota Surakarta Nomor 11 Tahun 2022 tentang Perusahaan Umum Daerah Air Minum Kota Surakarta*, 2022.
 
